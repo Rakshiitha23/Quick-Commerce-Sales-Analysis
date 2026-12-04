@@ -23,8 +23,11 @@ An end-to-end data analytics project focused on analysing sales performance, cus
 The project includes four interactive dashboard pages:
 
 **1. Executive Overview –** Sales and revenue performance.
+
 **2. Customer Insights –** Customer behaviour and satisfaction.
+
 **3. Product & Discount Analysis –** Product performance and discount effectiveness.
+
 **4. Delivery & Operations –** Delivery performance and operational analysis.
 
 ## 🔄 Project Workflow
