@@ -1,6 +1,6 @@
 ## 📊 Quick Commerce Sales Analysis
 
-An end-to-end data analytics project focused on analysing sales performance, customer behaviour, product performance, discount effectiveness, and delivery operations.
+An end-to-end data analytics project analyzing **1,000,000 quick commerce orders** across platforms like Swiggy Instamart, Flipkart Minutes, and Dunzo. The workflow covers data cleaning and feature engineering in **Python**, SQL querying in **MySQL**, and interactive visualization in **Power BI**.
 
 ## 🛠️ Tools & Technologies
 
@@ -18,6 +18,20 @@ An end-to-end data analytics project focused on analysing sales performance, cus
 - Analyse delivery time, distance, and partner ratings.
 - Generate meaningful business insights.
 
+## 📈 Key Business Metrics
+
+| Metric | Value
+|:---|:---|
+|**Total Revenue**| ₹571.64M |
+|**Total Orders**| 1M |
+|**Average Order Value**| ₹571.64 |
+|**Total Items Sold**| 10M |
+|**Average Customer Age**| 38.47 |
+|**Average Customer Rating**| 3.04 |
+|**Average Delivery Time**| 16.45 min |
+|**Average Delivery Distance**| 7.75 km |
+| **Average Delivery Partner Rating**| 3.75 |
+
 ## 📈 Power BI Dashboard
 
 The project includes four interactive dashboard pages:
@@ -31,10 +45,14 @@ The project includes four interactive dashboard pages:
 **4. Delivery & Operations –** Delivery performance and operational analysis.
 
 ## 🔄 Project Workflow
-
-1. Cleaned and preprocessed raw data using Python.
-2. Analysed business questions using SQL.
-3. Developed an interactive four-page dashboard using Power BI.
+1. **Data Cleaning & Feature Engineering (Python)**
+   * Handled missing values in `City` (filled with `'Unknown'`) and imputed missing values for `Items_Count`, `Customer_Rating`, and `Delivery_Partner_Rating` using group medians.
+   * Rounded numerical columns and engineered categorical features including `Age_Group`, `Odere_Value_Category`, `Delivery_Time_Category`, `Distance_Category`, `Discount_Status`, and `Customer_Rating_Category`.
+   * Exported the cleaned dataset to `Quick_Commerce_Sales.csv` and loaded it into a MySQL database (`QuickCommerceSales.sales`).
+2. **Exploratory Data Analysis (SQL)**
+   * Executed 10 analytical queries to evaluate total orders, total revenue, sales by company, top 5 cities, popular product categories, average delivery times, customer ratings, discount impact, top 10 highest-value orders, and company revenue rankings.
+3. **Dashboarding (Power BI)**
+   * Built a multi-page interactive Power BI report to visualize key business metrics and performance trends.
 
 ## 💡 Skills Demonstrated
 
