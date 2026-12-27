@@ -47,7 +47,7 @@ The project includes four interactive dashboard pages:
 ## 🔄 Project Workflow
 1. **Data Cleaning & Feature Engineering (Python)**
    * Handled missing values in `City` (filled with `'Unknown'`) and imputed missing values for `Items_Count`, `Customer_Rating`, and `Delivery_Partner_Rating` using group medians.
-   * Rounded numerical columns and engineered categorical features including `Age_Group`, `Odere_Value_Category`, `Delivery_Time_Category`, `Distance_Category`, `Discount_Status`, and `Customer_Rating_Category`.
+   * Rounded numerical columns and engineered categorical features including `Age_Group`, `Order_Value_Category`, `Delivery_Time_Category`, `Distance_Category`, `Discount_Status`, and `Customer_Rating_Category`.
    * Exported the cleaned dataset to `Quick_Commerce_Sales.csv` and loaded it into a MySQL database (`QuickCommerceSales.sales`).
 2. **Exploratory Data Analysis (SQL)**
    * Executed 10 analytical queries to evaluate total orders, total revenue, sales by company, top 5 cities, popular product categories, average delivery times, customer ratings, discount impact, top 10 highest-value orders, and company revenue rankings.
